@@ -320,7 +320,7 @@
     <!-- 右侧：歌曲信息与三行歌词 -->
     <div class="info-container">
       <div class="header-line">
-        <span class="track-title" id="trackTitle">等待 SPlayer-Next 连接...</span>
+        <span class="track-title" id="trackTitle">等待 WS 连接...</span>
         <span class="track-artist" id="trackArtist"></span>
       </div>
 
@@ -407,9 +407,9 @@
 
         state.ws.onopen = () => {
           dom.statusDot.classList.remove("disconnected");
-          dom.statusDot.title = "已连接到 SPlayer-Next";
+          dom.statusDot.title = "已连接到 WS";
           if (!state.track) {
-            dom.trackTitle.innerText = "已连接 SPlayer，请播放或切歌...";
+            dom.trackTitle.innerText = "已连接 WS，请播放或切歌...";
           }
           fetchInitialState();
         };
@@ -425,7 +425,7 @@
 
         state.ws.onclose = () => {
           dom.statusDot.classList.add("disconnected");
-          dom.statusDot.title = "与 SPlayer-Next 断开连接，尝试重连中...";
+          dom.statusDot.title = "与 WS 断开连接，尝试重连中...";
           setTimeout(initConnection, CONFIG.reconnectIntervalMs);
         };
 

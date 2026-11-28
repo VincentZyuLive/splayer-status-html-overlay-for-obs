@@ -200,7 +200,7 @@ OBS 浏览器源默认就是透明背景，不需要额外写“自定义 CSS”
 - 右键浏览器源刷新一次
 - 检查 OBS 日志中是否有本地文件加载错误
 
-### 🔌 页面显示“等待 SPlayer-Next 连接”
+### 🔌 页面显示“等待 WS 连接”
 
 - 确认 SPlayer 的“允许外部控制”和“启用 WebSocket”已打开
 - 确认 `scripts/configure.py` 设置的 host/port 与 SPlayer 一致
